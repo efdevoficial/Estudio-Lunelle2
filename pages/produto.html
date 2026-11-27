@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalhes do produto | Estúdio Lunelle</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="../CSS/style.css">
+    <link rel="stylesheet" href="../CSS/produtos.css">
+    <link rel="stylesheet" href="../CSS/responsivo.css">
+    <link rel="stylesheet" href="../CSS/interativo.css">
+    <link rel="icon" type="image/x-icon" href="../assets/logo/WhatsApp Image 2026-10-28 at 12.00.47.jpeg">
+
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="container navbar">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">L</span>
+                <span>Estúdio <strong>Lunelle</strong></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="../index.html">Início</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="../index.html#sobre">Sobre nós</a>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="login-link" aria-label="Minha conta">
+                    <span class="nav-icon" aria-hidden="true">👤</span>
+                    <span class="nav-label">Minha conta</span>
+                </a>
+
+                <a href="carrinho.html" class="cart-button" aria-label="Carrinho">
+                    <span class="nav-icon" aria-hidden="true">🛍</span>
+                    <span class="nav-label">Carrinho</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a>
+
+                <button class="menu-button" id="menuButton" aria-label="Abrir menu" aria-expanded="false">
+                    ☰
+                </button>
+            </div>
+
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="product-detail-section">
+            <div class="container">
+
+                <div id="productDetail" class="product-detail">
+
+                    <div class="product-detail-image">
+                        <img id="productImage" src="../assets/images/placeholder.jpg" alt="Produto Estúdio Lunelle">
+                    </div>
+
+                    <div class="product-detail-info">
+
+                        <span id="productCategory" class="eyebrow">
+                            PRODUTO
+                        </span>
+
+                        <h1 id="productName">
+                            Carregando produto...
+                        </h1>
+
+                        <p id="productDescription">
+                            Aguarde enquanto carregamos os detalhes.
+                        </p>
+
+                        <h2 id="productPrice" class="product-price">
+                            R$ 0,00
+                        </h2>
+
+                        <div class="quantity-selector">
+                            <label for="productQuantity">
+                                Quantidade
+                            </label>
+
+                            <input type="number" id="productQuantity" value="1" min="1" max="99">
+                        </div>
+
+                        <div class="product-actions">
+
+                            <button type="button" id="addToCart" class="btn btn-outline">
+                                Adicionar ao carrinho
+                            </button>
+
+                            <button type="button" id="buyNow" class="btn btn-primary">
+                                Comprar agora
+                            </button>
+
+                        </div>
+
+                        <a href="produtos.html" class="text-link">
+                            ← Voltar aos produtos
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>© 2026 Estúdio Lunelle.</p>
+            <span>Desenvolvido por <strong>EFDev</strong></span>
+            <span class="version">BETA V1.0.0</span>
+        </div>
+    </footer>
+
+    <script src="../JS/main.js" defer></script>
+    <script src="../JS/ui.js" defer></script>
+    <script src="../JS/carrinho.js" defer></script>
+    <script type="module" src="../JS/produtos.js"></script>
+    <script type="module" src="../JS/pedidos.js"></script>
+
+
+</body>
+
+</html>
